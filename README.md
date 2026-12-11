@@ -6,7 +6,7 @@ In-depth hardware breakdowns of various Topre REALFORCE models.
 
 | Slug | Model |
 | --- | --- |
-| `realforce-compact-jis` | RealForce Compact (JIS tenkeyless, USB `0853:0200`; likely a first-generation Realforce 91U) |
+| `realforce-compact-jis` | Realforce 91UBK-S (NG01BS), JIS tenkeyless; reports over USB as "RealForce Compact" (`0853:0200`) |
 
 ## License
 
