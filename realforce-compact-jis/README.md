@@ -28,7 +28,7 @@ Visible from the top once the top case is off, with the keycaps still in place:
 
 ## Disassembly
 
-1. Remove the screws on the bottom case and lift it from the back edge (`snapshot-1`). The main PCB stays attached to the key housing, bottom side facing up (`snapshot-2`, `snapshot-3`, `snapshot-5`).
+1. The bottom case has no screws. It is held by four plastic latches along the bottom of the back edge: nudge each one free with a flat-head screwdriver and the case slides off (`snapshot-1`). The main PCB stays attached to the key housing, bottom side facing up (`snapshot-2`, `snapshot-3`, `snapshot-5`).
 2. From the top, with the top case off, the controller strip above the F-row is exposed (`snapshot-4`).
 
 ## Images
